@@ -88,7 +88,7 @@ public class CommandeParcours : MonoBehaviour
 
     /// <summary>
     /// Vérifie l’appui du pilote et applique son déplacement et son saut au Rigidbody.
-    /// // Documentation Unity 6000.5 — Rigidbody.linearVelocity
+    /// Documentation Unity 6000.5 — Rigidbody.linearVelocity
     /// https://docs.unity.com/en-us/engine/6000.5/script-reference/unityengine/rigidbody/linearvelocity
     /// </summary>
     private void FixedUpdate()
