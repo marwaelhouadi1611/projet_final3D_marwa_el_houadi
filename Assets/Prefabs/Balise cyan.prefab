@@ -182,4 +182,5 @@ MonoBehaviour:
   fonction: 0
   course: {fileID: 0}
   profil: {fileID: 11400000, guid: d1d6271972ec0fc499cab6ba37561c28, type: 2}
+  cristal: {fileID: 2419807741788137333}
   retour: {x: 0, y: 0, z: 0}

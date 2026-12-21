@@ -1,13 +1,27 @@
 using UnityEngine;
 
-/// <summary>Regroupe l’amplitude et les durées d’un cycle de balayage.</summary>
-[CreateAssetMenu(menuName = "Parcours/Profil d’obstacle")]
-public sealed class ProfilObstacle : ScriptableObject
+/// <summary>
+/// Regroupe les réglages de déplacement partagés par des barrages.
+/// </summary>
+public class ProfilObstacle : ScriptableObject
 {
+    private const float DureeMinimale = 0.02f;
+
     [SerializeField] private float amplitude = 3f;
-    [SerializeField] private float periode = 2f;
+    [SerializeField, Tooltip("Durée d’un trajet à l’aller ou au retour.")]
+    private float periode = 2f;
     [SerializeField] private float pause = 1f;
+
+    /// <summary>
+    /// Indique la distance parcourue entre les deux extrémités.
+    /// </summary>
     public float Amplitude => amplitude;
-    public float Periode => periode;
-    public float Pause => pause;
+    /// <summary>
+    /// Indique la durée d’un déplacement entre les deux extrémités, en secondes.
+    /// </summary>
+    public float Periode => Mathf.Max(DureeMinimale, periode);
+    /// <summary>
+    /// Indique le temps d’arrêt du barrage à l’extrémité, en secondes.
+    /// </summary>
+    public float Pause => Mathf.Max(DureeMinimale, pause);
 }

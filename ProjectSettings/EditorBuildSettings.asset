@@ -8,5 +8,4 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ParcoursBalises.unity
     guid: f8f63ee4c8e45cd4a93b38742e20becc
-  m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: bfe0a7943aa049759c6550f3b555daa4, type: 3}
+  m_configObjects: {}

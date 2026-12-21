@@ -1,11 +1,11 @@
 using UnityEngine;
 
-/// <summary>Décrit la valeur et la couleur communes aux balises d’une même variante.</summary>
-[CreateAssetMenu(menuName = "Parcours/Profil de balise")]
-public sealed class ProfilBalise : ScriptableObject
+/// <summary>Définit la valeur commune aux balises d’une même variante.</summary>
+public class ProfilBalise : ScriptableObject
 {
     [SerializeField] private int valeur = 1;
-    [SerializeField] private Color couleur = Color.cyan;
+    /// <summary>
+    /// Indique le nombre de points attribués pour cette variante de balise.
+    /// </summary>
     public int Valeur => valeur;
-    public Color Couleur => couleur;
 }

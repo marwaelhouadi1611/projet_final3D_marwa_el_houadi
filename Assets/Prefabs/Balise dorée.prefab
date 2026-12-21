@@ -70,6 +70,7 @@ MonoBehaviour:
   fonction: 0
   course: {fileID: 0}
   profil: {fileID: 11400000, guid: b04a636800156c84e9d777043e2a3b1a, type: 2}
+  cristal: {fileID: 4094719115522922782}
   retour: {x: 0, y: 0, z: 0}
 --- !u!1 &6195249354690665915
 GameObject:
