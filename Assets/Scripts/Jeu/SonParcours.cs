@@ -95,7 +95,7 @@ public class SonParcours : MonoBehaviour
     /// Convertit le pourcentage linéaire du bouton vers le bon niveau de
     /// décibels afin que l’effet du contrôle corresponde au volume entendu.
     /// {==/// <remarks>==}
-    /// Code pris de:https://cours-alexandre-ouellet.github.io/jeux-3d/programmer/sons/?h=mus#gerer-lintensite-sonore
+    /// Code emprunté de:https://cours-alexandre-ouellet.github.io/jeux-3d/programmer/sons/?h=mus#gerer-lintensite-sonore
     /// {==</remarks>==}
     ///</summary>
     /// <param name="volumeLineaire">Le pourcentage de puissance sonore à affecter.</param>
